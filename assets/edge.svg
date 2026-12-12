@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 150 900" fill="none">
+  <defs>
+    <linearGradient id="wave" x2="0" y2="1">
+      <stop stop-color="#ff45bc"/>
+      <stop offset=".45" stop-color="#ad60ff"/>
+      <stop offset="1" stop-color="#24eaff"/>
+    </linearGradient>
+    <path id="line" d="M-18 0Q-15 140 91 265Q-9 333 37 426L136 514Q-13 570 68 718Q1 780-12 900" stroke="url(#wave)" stroke-width=".8"/>
+    <g id="bundle">
+      <use xlink:href="#line"/>
+      <use xlink:href="#line" transform="translate(-3 6)"/>
+      <use xlink:href="#line" transform="translate(-6 12)"/>
+      <use xlink:href="#line" transform="translate(-9 18)"/>
+    </g>
+  </defs>
+  <use xlink:href="#bundle"/>
+  <use xlink:href="#bundle" transform="translate(-12 24)" opacity=".75"/>
+  <use xlink:href="#bundle" transform="translate(-24 48)" opacity=".52"/>
+  <use xlink:href="#bundle" transform="translate(-36 72)" opacity=".3"/>
+  <use xlink:href="#bundle" transform="translate(-48 96)" opacity=".16"/>
+</svg>

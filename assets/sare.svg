@@ -2,11 +2,20 @@
 <!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
  "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
 <svg version="1.0" xmlns="http://www.w3.org/2000/svg"
- width="1080.000000pt" height="1080.000000pt" viewBox="0 0 1080.000000 575.000000"
+ viewBox="120 170 856 666"
  preserveAspectRatio="xMidYMid meet">
 
+<defs>
+  <linearGradient id="flux" x1="0" y1="0" x2="1" y2=".65">
+    <stop stop-color="#ff78cd"/>
+    <stop offset=".32" stop-color="#ffa4e6"/>
+    <stop offset=".55" stop-color="#cabaff"/>
+    <stop offset=".77" stop-color="#7aebff"/>
+    <stop offset="1" stop-color="#ffa4e6"/>
+  </linearGradient>
+</defs>
 <g transform="translate(0.000000,1080.000000) scale(0.100000,-0.100000)"
-fill="#000000" stroke="none">
+fill="url(#flux)" stroke="none">
 <path d="M7280 9020 c0 -12 18 -38 39 -58 22 -21 43 -51 46 -67 4 -17 22 -46
 40 -65 18 -19 36 -49 39 -66 4 -17 22 -46 41 -64 19 -18 37 -46 40 -62 4 -16
 24 -48 46 -70 21 -23 39 -47 39 -55 0 -8 12 -13 30 -13 17 0 30 4 30 9 0 5 12

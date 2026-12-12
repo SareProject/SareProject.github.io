@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 330 82">
+  <defs>
+    <linearGradient id="ansi">
+      <stop stop-color="#ff83c8"/><stop offset=".38" stop-color="#ce9aff"/>
+      <stop offset=".72" stop-color="#90bbff"/><stop offset="1" stop-color="#6cf6ea"/>
+    </linearGradient>
+    <pattern id="crt" width="1" height="2.5" patternUnits="userSpaceOnUse">
+      <path stroke="#090618" stroke-opacity=".46" stroke-width=".7" d="M0 0h1"/>
+    </pattern>
+    <path id="letters" fill-rule="evenodd" d="M10 0h60v15H20v13h40v6h10v30H60v6H0V55h50V42H10v-6H0V7h10Z
+    M84 70V14h10V7h10V0h30v7h10v7h10v56h-20V49h-30v21Zm20-35h30V21h-8v-7h-14v7h-8Z
+    M168 0h60v7h10v28h-10v10h-7v6h9v7h8v12h-24V59h-8V49h-18v21h-20Zm20 14v20h30V14Z
+    M252 0h70v14h-50v14h40v14h-40v14h50v14h-70Z"/>
+  </defs>
+  <use xlink:href="#letters" transform="translate(6 8)" fill="none" stroke="url(#ansi)" stroke-width="1" opacity=".75"/>
+  <use xlink:href="#letters" transform="translate(3 4)" fill="#282044"/>
+  <use xlink:href="#letters" fill="url(#ansi)"/>
+  <use xlink:href="#letters" fill="url(#crt)"/>
+</svg>
