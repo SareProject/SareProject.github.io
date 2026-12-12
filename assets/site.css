@@ -39,7 +39,7 @@ header { position:relative; z-index:2; border-bottom:1px solid var(--rule) }
 .bar { height:74px; gap:26px; font-size:15px }
 .brand { font-size:22px; font-weight:bold }
 .brand img { margin-right:10px }
-.brand span,.p,.intro a,.prompt b,.links a::before { color:var(--cyan) }
+.p,.intro a,.prompt b,.links a::before { color:var(--cyan) }
 nav { margin:auto; gap:clamp(18px,3vw,48px); color:var(--muted) }
 nav a::before { content:"./"; color:var(--purple) }
 .github { gap:8px }
